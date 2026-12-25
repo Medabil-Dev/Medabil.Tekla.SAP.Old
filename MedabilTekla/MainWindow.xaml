@@ -1,7 +1,6 @@
-﻿<mui:ModernWindow x:Class="MedabilTekla.MainWindow"
+﻿<Window x:Class="MedabilTekla.MainWindow"
                   xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                   xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                  xmlns:mui="http://firstfloorsoftware.com/ModernUI"
                   Title="Gerar Pacote Tekla" 
                   WindowStartupLocation="CenterScreen"
                   Width="850"
@@ -329,4 +328,4 @@
             </WrapPanel>
         </Grid>
     </Grid>
-</mui:ModernWindow>
+</Window>

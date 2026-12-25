@@ -35,9 +35,6 @@
     <Reference Include="EPPlus">
       <HintPath>..\..\DLLS\EPPlus.dll</HintPath>
     </Reference>
-    <Reference Include="FirstFloor.ModernUI">
-      <HintPath>..\..\DLLS\FirstFloor.ModernUI.dll</HintPath>
-    </Reference>
     <Reference Include="HelixToolkit">
       <HintPath>..\..\DLLS\HelixToolkit.dll</HintPath>
     </Reference>

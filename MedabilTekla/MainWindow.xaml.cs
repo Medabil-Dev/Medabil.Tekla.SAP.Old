@@ -2,7 +2,6 @@
 using DLM.cam;
 using DLM.encoder;
 using DLM.vars;
-using FirstFloor.ModernUI.Windows.Controls;
 using OfficeOpenXml.FormulaParsing.Excel.Functions.Text;
 using System;
 using System.CodeDom;
@@ -30,7 +29,7 @@ namespace MedabilTekla
     /// <summary>
     /// Interaction logic for MainWindow.xaml
     /// </summary>
-    public partial class MainWindow : ModernWindow
+    public partial class MainWindow : Window
     {
         private bool Verifica_Aba_0()
         {
